@@ -1,5 +1,5 @@
 # Product Assortment & Sales Analysis - Northwind Dataset
-Анализ товарного ассортимента и продаж Northwind при помощи MS Excel
+### **Анализ товарного ассортимента и продаж Northwind при помощи MS Excel**
 
 > Проект выполнен в рамках практики и демонстрации навыков в аналитике больших данных и применении аналитических инструментов.
 > Скорее всего, вы нашли его, перейдя по ссылке в моем [резюме](https://volgograd.hh.ru/resume/b9758e61ff101768eb0039ed1f437061786156) или сопроводительном письме.
@@ -13,6 +13,10 @@
 > [Product Assortment & Sales Queries - Northwind dataset](https://github.com/Didiplant/Product-Assortment-Sales-Queries---Northwind-dataset)
 
 Ниже приведены результаты анализа товарного ассортимента и продаж Northwind. Данная работа является логическим продолжением [этого](https://github.com/Didiplant/Product-Assortment-Sales-Queries---Northwind-dataset) проекта.
+
+### **Цель:**
+
+Создание интерактивного Excel-дашборда, отображающего KPI ассортимента, прибыльность, продажи и вклад в выручку, сравнение цен со средним/медианой, ABC-анализ. Интерпретировать результаты в аналитическом отчете.
 
 ### **Используемые данные:**
 
