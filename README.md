@@ -1,4 +1,4 @@
-# Product Assortment & Sales Analysis - Northwind Dataset
+# Product Assortment & Sales Analysis with MS Excel
 ### **Анализ и визуализация данных ассортимента и продаж в MS Excel**
 
 > Проект выполнен в рамках практики и демонстрации навыков в аналитике больших данных и применении аналитических инструментов.
@@ -10,7 +10,7 @@
 > [Uplift Modeling, T-Learner - Criteo Uplift Modeling dataset](https://github.com/Didiplant/Uplift-Modeling-T-Learner---Criteo-Uplift-Modeling-dataset)
 > 
 > MySQL:
-> [Product Assortment & Sales Queries - Northwind dataset](https://github.com/Didiplant/Product-Assortment-Sales-Queries---Northwind-dataset)
+> [Product Assortment & Sales Queries - Northwind dataset](https://github.com/Didiplant/Product-Assortment-Sales-Queries-with-MySQL)
 
 Ниже приведены результаты анализа товарного ассортимента и продаж Northwind. Данная работа является логическим продолжением [этого](https://github.com/Didiplant/Product-Assortment-Sales-Queries---Northwind-dataset) проекта.
 
