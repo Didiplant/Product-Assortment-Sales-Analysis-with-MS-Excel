@@ -10,7 +10,7 @@
 > [Uplift Modeling, T-Learner - Criteo Uplift Modeling dataset](https://github.com/Didiplant/Uplift-Modeling-T-Learner---Criteo-Uplift-Modeling-dataset)
 > 
 > MySQL:
-> [Product Assortment & Sales Queries - Northwind dataset](https://github.com/Didiplant/Product-Assortment-Sales-Queries-with-MySQL)
+> [Product Assortment & Sales Queries with MySQL](https://github.com/Didiplant/Product-Assortment-Sales-Queries-with-MySQL)
 
 Ниже приведены результаты анализа товарного ассортимента и продаж Northwind. Данная работа является логическим продолжением [этого](https://github.com/Didiplant/Product-Assortment-Sales-Queries---Northwind-dataset) проекта.
 
